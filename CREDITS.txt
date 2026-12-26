@@ -1,0 +1,10 @@
+Cheta: Macedonia 1903 - third-party material
+Ground and rock textures: ambientCG (CC0), via the Terrain3D demo project
+Bark, foliage and soil textures: ez-tree by Daniel Greenheck (MIT)
+Human base mesh, skin, moustache and eyes: MakeHuman community assets (CC0)
+Movement animations: Universal Animation Library by Quaternius (CC0)
+3D engine: three.js (MIT, lib/three-LICENSE.txt)
+Everything else (terrain, clothing, weapons, buildings, trees, code, sound) was made for this game.
+Voices: synthesised with Kokoro-82M (Apache 2.0); Macedonian pronunciation rules written for this game
+Chapter 2 history: Museum of Macedonia (museum.org.mk) and Wikipedia, "Battle of Meckin Kamen". Pitu Guli's speech is dramatised; one line is adapted from words the museum attributes to him.
+Rifle, bayonet, strafe, reload and extra death animations: Mesh2Motion (CC0, github.com/Mesh2Motion/mesh2motion-app), retargeted to these characters. Walking, running, kneeling: Quaternius Universal Animation Library 1 and 2 (CC0).
