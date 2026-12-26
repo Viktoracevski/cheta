@@ -8,3 +8,5 @@ Everything else (terrain, clothing, weapons, buildings, trees, code, sound) was 
 Voices: synthesised with Kokoro-82M (Apache 2.0); Macedonian pronunciation rules written for this game
 Chapter 2 history: Museum of Macedonia (museum.org.mk) and Wikipedia, "Battle of Meckin Kamen". Pitu Guli's speech is dramatised; one line is adapted from words the museum attributes to him.
 Rifle, bayonet, strafe, reload and extra death animations: Mesh2Motion (CC0, github.com/Mesh2Motion/mesh2motion-app), retargeted to these characters. Walking, running, kneeling: Quaternius Universal Animation Library 1 and 2 (CC0).
+
+Battle sounds (explosions, cannon, bullets, bugle, drums, gaida, bell) were synthesised for this game.
